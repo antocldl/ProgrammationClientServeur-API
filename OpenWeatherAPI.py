@@ -76,9 +76,11 @@ def main() -> None:
         print_result("Erreur Config", "OPENWEATHER_API_KEY manquante dans l'environnement.")
         return
 
+    looking_for = "LONDON,GB"
+
     client = WeatherClient(api_key=api_key)
-    raw = client.fetch_weather_by_city("Verviers,BE")
-    print_result("Météo Verviers", format_weather_summary(raw))
+    raw = client.fetch_weather_by_city(looking_for)
+    print_result(f"Météo {looking_for}", format_weather_summary(raw))
     AntoUtils.print_separator(); print("\n")
 
 
