@@ -86,7 +86,7 @@ def ensure_auth(client: MemfyClient, username: str, email: str, password: str) -
 
 
 def main() -> None:
-    client = MemfyClient(base_url="http://127.0.0.1:8080")
+    client = MemfyClient(base_url="https://dab8-91-183-3-167.ngrok-free.app")
 
     AntoUtils.cls()
 
