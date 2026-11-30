@@ -69,7 +69,7 @@ def format_weather_summary(payload: dict) -> dict:
 
 
 def main() -> None:
-    api_key = os.getenv("OPENWEATHER_API_KEY", "").strip()
+    api_key = "3ad9cc2703e46e2562fa8aca6cf69eb7"
     AntoUtils.cls()
 
     if not api_key:
